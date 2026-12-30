@@ -1,5 +1,7 @@
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
+
 export const alt = "SEDNA Co., Ltd. — Serve the Data, Network and AI";
 export const size = {
   width: 1200,

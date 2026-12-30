@@ -30,20 +30,34 @@ const securityHeaders = [
   },
 ];
 
+const isGitHubPages = process.env.DEPLOY_TARGET === "github-pages";
+const basePath = isGitHubPages
+  ? process.env.NEXT_PUBLIC_BASE_PATH ?? "/sedna"
+  : "";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
-  async redirects() {
-    return LEGACY_REDIRECTS;
-  },
-  async headers() {
-    return [
-      {
-        source: "/(.*)",
-        headers: securityHeaders,
-      },
-    ];
-  },
+  ...(isGitHubPages
+    ? {
+        output: "export",
+        basePath,
+        trailingSlash: true,
+        images: { unoptimized: true },
+      }
+    : {
+        async redirects() {
+          return LEGACY_REDIRECTS;
+        },
+        async headers() {
+          return [
+            {
+              source: "/(.*)",
+              headers: securityHeaders,
+            },
+          ];
+        },
+      }),
 };
 
 export default nextConfig;

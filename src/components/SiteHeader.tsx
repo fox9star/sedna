@@ -13,13 +13,19 @@ interface SiteHeaderProps {
   locale: Locale;
 }
 
+function normalizePath(path: string): string {
+  if (!path || path === "/") return "/";
+  return path.replace(/\/+$/, "") || "/";
+}
+
 function swapLocalePath(pathname: string, target: Locale): string {
+  const normalized = normalizePath(pathname);
   const withoutEn =
-    pathname === "/en"
+    normalized === "/en"
       ? "/"
-      : pathname.startsWith("/en/")
-        ? pathname.slice(3)
-        : pathname || "/";
+      : normalized.startsWith("/en/")
+        ? normalized.slice(3)
+        : normalized;
   if (target === "en") {
     return withoutEn === "/" ? "/en" : `/en${withoutEn}`;
   }
@@ -28,7 +34,8 @@ function swapLocalePath(pathname: string, target: Locale): string {
 
 export function SiteHeader({ locale }: SiteHeaderProps) {
   const ui = getUi(locale);
-  const pathname = usePathname() || (locale === "en" ? "/en" : "/");
+  const rawPathname = usePathname() || (locale === "en" ? "/en" : "/");
+  const pathname = normalizePath(rawPathname);
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [

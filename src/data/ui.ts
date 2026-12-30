@@ -163,6 +163,9 @@ export const UI = {
       notConfiguredTitle: "자동 메일 발송 연동이 아직 설정되지 않았습니다.",
       notConfiguredBody:
         "배포 환경에 RESEND_API_KEY를 설정하면 즉시 자동 발송됩니다. 지금은 아래 버튼으로 이메일 앱을 열어 바로 보내실 수 있습니다.",
+      staticFallbackTitle: "작성하신 내용으로 이메일 앱을 열어 전송할 수 있습니다.",
+      staticFallbackBody:
+        "현재 정적 호스팅 환경에서는 서버 메일 발송 대신 아래 버튼으로 이메일 클라이언트를 열어 담당자(jahn@sedna-lab.com)에게 바로 발송됩니다.",
       openMailClient: "이메일로 직접 보내기",
       errorFallback: "전송 중 오류가 발생했습니다. 잠시 후 다시 시도하거나 이메일로 직접 연락해 주세요.",
     },
@@ -365,6 +368,9 @@ export const UI = {
       notConfiguredTitle: "Automated email delivery is not configured yet.",
       notConfiguredBody:
         "Set RESEND_API_KEY in the deployment environment to enable direct form delivery. Meanwhile, use the button below to email us directly.",
+      staticFallbackTitle: "Ready to send via your email client.",
+      staticFallbackBody:
+        "On static hosting, server-side mail delivery is unavailable. Click below to open your email app pre-filled to jahn@sedna-lab.com.",
       openMailClient: "Open Email Client",
       errorFallback: "Could not send your message right now. Please try again or email us directly.",
     },

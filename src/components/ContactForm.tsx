@@ -11,11 +11,13 @@ interface ContactFormProps {
   locale: Locale;
 }
 
+const IS_STATIC_FORM = process.env.NEXT_PUBLIC_STATIC_FORM === "true";
+
 type SubmitState =
   | { status: "idle" }
   | { status: "submitting" }
   | { status: "success" }
-  | { status: "unconfigured"; mailtoUrl: string }
+  | { status: "unconfigured"; mailtoUrl: string; staticMode?: boolean }
   | { status: "error"; message: string };
 
 export function ContactForm({ locale }: ContactFormProps) {
@@ -53,6 +55,16 @@ export function ContactForm({ locale }: ContactFormProps) {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!consent) return;
+
+    if (IS_STATIC_FORM) {
+      setState({
+        status: "unconfigured",
+        mailtoUrl: buildMailto(),
+        staticMode: true,
+      });
+      return;
+    }
+
     setState({ status: "submitting" });
 
     try {
@@ -296,9 +308,15 @@ export function ContactForm({ locale }: ContactFormProps) {
           <div className="flex items-start gap-2.5">
             <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
             <div>
-              <p className="font-semibold">{ui.contact.notConfiguredTitle}</p>
+              <p className="font-semibold">
+                {state.staticMode
+                  ? ui.contact.staticFallbackTitle
+                  : ui.contact.notConfiguredTitle}
+              </p>
               <p className="mt-1 text-xs leading-relaxed opacity-90">
-                {ui.contact.notConfiguredBody}
+                {state.staticMode
+                  ? ui.contact.staticFallbackBody
+                  : ui.contact.notConfiguredBody}
               </p>
               <a
                 href={state.mailtoUrl}
