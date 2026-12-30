@@ -1,0 +1,115 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+
+[[redirects]]
+  from = "/%EC%86%8C%EA%B0%9C"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%97%B0%ED%98%81"
+  to = "/projects"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%A3%BC%EC%9A%94%EC%97%85%EB%AC%B4"
+  to = "/solutions"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%95%B4%EC%96%91%EC%95%88%EC%A0%84"
+  to = "/solutions/smart-maritime-safety"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%82%B0%EC%97%85%ED%98%84%EC%9E%A5-%EC%9E%AC%ED%95%B4%EC%9C%84%ED%97%98-%EC%A7%95%ED%9B%84-%EC%95%88%EC%A0%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81"
+  to = "/solutions/industrial-safety"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%8A%A4%EB%A7%88%ED%8A%B8-%ED%8C%A9%ED%86%A0%EB%A6%AC1"
+  to = "/solutions/smart-factory"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%8A%A4%EB%A7%88%ED%8A%B8-%ED%8C%A9%ED%86%A0%EB%A6%AC"
+  to = "/solutions/smart-factory"
+  status = 301
+
+[[redirects]]
+  from = "/%EB%B3%B4%EC%95%88-%EC%86%94%EB%A3%A8%EC%85%98"
+  to = "/solutions/security"
+  status = 301
+
+[[redirects]]
+  from = "/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%EA%B8%B0%EC%88%A0"
+  to = "/solutions/blockchain"
+  status = 301
+
+[[redirects]]
+  from = "/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%94%EB%A3%A8%EC%85%981"
+  to = "/solutions/big-data"
+  status = 301
+
+[[redirects]]
+  from = "/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%94%EB%A3%A8%EC%85%98"
+  to = "/solutions/big-data"
+  status = 301
+
+[[redirects]]
+  from = "/%EB%A8%B8%EC%8B%A0-%EB%9F%AC%EB%8B%9D"
+  to = "/solutions/machine-learning"
+  status = 301
+
+[[redirects]]
+  from = "/elementor-369"
+  to = "/solutions/iot-platform"
+  status = 301
+
+[[redirects]]
+  from = "/%ED%86%B5%EC%8B%A0%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EA%B0%9C%EB%B0%9C"
+  to = "/solutions/communication-protocol"
+  status = 301
+
+[[redirects]]
+  from = "/%EC%97%B0%EB%9D%BD%EC%B2%98"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/hello-world"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/sedna-home"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/category/uncategorized"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
