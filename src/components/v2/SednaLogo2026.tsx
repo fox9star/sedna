@@ -35,7 +35,7 @@ export function SednaLogo2026({
 
   const mark = (
     <svg
-      viewBox="-14 -14 282 288"
+      viewBox="-12 -13 265 234"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={`shrink-0 ${iconDims}`}
@@ -76,14 +76,15 @@ export function SednaLogo2026({
       </g>
       {size === "hero" ? (
         <text
-          x="126"
-          y="140"
+          x="120.3"
+          y="103.6"
           textAnchor="middle"
-          fontSize="44"
+          dominantBaseline="central"
+          fontSize="30"
           fontWeight="800"
-          letterSpacing="-1"
+          letterSpacing="-0.5"
         >
-          <tspan fill="#E61919">Se</tspan>
+          <tspan fill="#E61919" className="dark:fill-[#FF453A]">Se</tspan>
           <tspan className="fill-[#1F4E79] dark:fill-white">DNA</tspan>
         </text>
       ) : null}
