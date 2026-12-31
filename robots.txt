@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://fox9star.github.io/sedna
+Sitemap: https://fox9star.github.io/sedna/sitemap.xml

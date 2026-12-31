@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/sedna/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/sedna/_next/static/chunks/13rspq35aqmqx.js"
+c:"/sedna/_next/static/chunks/0no4dgb73nfd3.js"
+d:"/sedna/_next/static/chunks/1vmm_gltdhekn.js"
+e:"/sedna/_next/static/chunks/0zlus4_k_5pnr.js"
+f:"SolutionsFilterGrid"
+10:I[93505,["$b","$c","$d","$e"],"$f"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8","children":[["$","header",null,{"className":"mb-12 max-w-3xl","children":[["$","p",null,{"className":"text-xs font-bold uppercase tracking-widest text-[#0068B7] dark:text-sky-400","children":"Solutions & Capabilities"}],["$","h1",null,{"className":"mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl dark:text-white","children":"Data · Network · AI 기반 9대 핵심 솔루션"}],["$","p",null,{"className":"mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-300","children":"안전 모니터링부터 스마트 팩토리, 보안, 블록체인, 빅데이터, 머신러닝, IoT 플랫폼 및 통신 시험환경까지."}]]}],["$","$L10",null,{"locale":"ko"}]]}],[["$","script","script-0",{"src":"/sedna/_next/static/chunks/1vmm_gltdhekn.js","async":true}],["$","script","script-1",{"src":"/sedna/_next/static/chunks/0zlus4_k_5pnr.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"solutions","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(ko)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"주요업무 · 9대 솔루션 | 주식회사 세드나 (SEDNA)"}],["$","meta","1",{"name":"description","content":"스마트 해양안전, 산업현장 안전 모니터링, 스마트 팩토리·팜·시티, 보안 솔루션, 블록체인, 빅데이터, 머신러닝·AI, IoT 네트워크 플랫폼, 통신프로토콜 시험환경."}],["$","link","2",{"rel":"canonical","href":"https://fox9star.github.io/sedna/solutions/"}],["$","link","3",{"rel":"alternate","hrefLang":"ko","href":"https://fox9star.github.io/sedna/solutions/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://fox9star.github.io/sedna/en/solutions/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://fox9star.github.io/sedna/solutions/"}],["$","meta","6",{"property":"og:title","content":"주요업무 · 9대 솔루션"}],["$","meta","7",{"property":"og:description","content":"스마트 해양안전, 산업현장 안전 모니터링, 스마트 팩토리·팜·시티, 보안 솔루션, 블록체인, 빅데이터, 머신러닝·AI, IoT 네트워크 플랫폼, 통신프로토콜 시험환경."}],["$","meta","8",{"property":"og:url","content":"https://fox9star.github.io/sedna/solutions/"}],["$","meta","9",{"property":"og:site_name","content":"주식회사 세드나 (SEDNA)"}],["$","meta","10",{"property":"og:locale","content":"ko_KR"}],["$","meta","11",{"property":"og:image","content":"https://fox9star.github.io/sedna/opengraph-image"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"SEDNA — Serve the Data, Network and AI"}],["$","meta","15",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"주요업무 · 9대 솔루션"}],["$","meta","19",{"name":"twitter:description","content":"스마트 해양안전, 산업현장 안전 모니터링, 스마트 팩토리·팜·시티, 보안 솔루션, 블록체인, 빅데이터, 머신러닝·AI, IoT 네트워크 플랫폼, 통신프로토콜 시험환경."}],["$","meta","20",{"name":"twitter:image","content":"https://fox9star.github.io/sedna/opengraph-image"}],["$","link","21",{"rel":"icon","href":"/sedna/icon.svg?icon.1l-1f54un8u1i.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"oT_4t9a2q47LtQofPYK7k"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"
