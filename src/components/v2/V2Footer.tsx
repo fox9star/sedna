@@ -80,7 +80,8 @@ export function V2Footer() {
               <code className="font-mono">기업소개 자료 231010세드나.pdf</code>,{" "}
               <code className="font-mono">기업소개(세드나)2023-5.ppt</code> 자료를
               반영해 구성했으며, 구 주소·개인 메일·내부 매출 추정치·미확정 항목은
-              제외했습니다.
+              제외했습니다. 일부 대표 이미지는 기술·사업 분야 이해를 돕기 위한
+              시각화 예시입니다.
             </p>
           </div>
         </div>

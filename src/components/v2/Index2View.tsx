@@ -16,7 +16,14 @@ import {
   Sparkles,
   TrendingUp,
 } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
+import daejeonRdCenterImg from "@/assets/images/daejeon-rd-center.webp";
+import heroAiotImg from "@/assets/images/hero-aiot-platform.webp";
+import lpwaTowerImg from "@/assets/images/lpwa-wireless-tower.webp";
+import sensorRdLabImg from "@/assets/images/sensor-rd-lab.webp";
+import smartEnergyWaterImg from "@/assets/images/smart-energy-water.webp";
+import smartFactoryImg from "@/assets/images/smart-factory-safety.webp";
 import { COMPANY } from "@/data/company";
 import {
   V2_BRAND,
@@ -48,9 +55,21 @@ export function Index2View() {
     <div id="top" className="overflow-x-clip">
       {/* 1. HERO — 2026 Logo & Brochure Positioning */}
       <section className="relative border-b border-slate-200/80 bg-gradient-to-br from-slate-50 via-white to-sky-50/40 dark:border-slate-800/80 dark:from-[#070D19] dark:via-[#0B1528] dark:to-[#0A1D2B]">
+        <Image
+          src={heroAiotImg}
+          alt="연결된 스마트 시티와 산업 시설의 AIoT 안전 네트워크 시각화"
+          fill
+          priority
+          sizes="100vw"
+          className="pointer-events-none object-cover object-center opacity-[0.26] dark:opacity-[0.42]"
+        />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_82%_26%,rgba(31,78,121,0.10),transparent_42%),radial-gradient(circle_at_15%_80%,rgba(230,25,25,0.06),transparent_40%),radial-gradient(circle_at_55%_90%,rgba(84,130,53,0.08),transparent_40%)] dark:bg-[radial-gradient(circle_at_82%_26%,rgba(56,189,248,0.14),transparent_42%),radial-gradient(circle_at_15%_80%,rgba(230,25,25,0.10),transparent_40%),radial-gradient(circle_at_55%_90%,rgba(84,130,53,0.12),transparent_40%)]"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/95 via-white/85 to-white/45 dark:from-[#070D19]/92 dark:via-[#070D19]/76 dark:to-[#070D19]/35"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-white via-transparent to-white/30 dark:from-[#070D19] dark:via-transparent dark:to-[#070D19]/35"
         />
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
@@ -179,7 +198,36 @@ export function Index2View() {
             subtitle="공식 브로슈어(2023.10)에 담긴 설립 목적, 경영방침·핵심가치·핵심역량 및 사유·창조·자유 선순환 철학입니다."
           />
 
-          <div className="mt-10 grid gap-6 lg:grid-cols-12">
+          <figure className="relative mt-8 overflow-hidden rounded-3xl border border-slate-200/80 shadow-sm dark:border-slate-800">
+            <div className="relative aspect-[21/9] w-full">
+              <Image
+                src={daejeonRdCenterImg}
+                alt="대전 대덕특구 스타일의 현대적인 ICT 연구개발 센터 전경 예시"
+                fill
+                sizes="(max-width: 1280px) 100vw, 1280px"
+                className="object-cover object-center"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/15 to-transparent"
+              />
+            </div>
+            <figcaption className="absolute right-0 bottom-0 left-0 flex flex-wrap items-end justify-between gap-2 p-5 text-white sm:p-6">
+              <div>
+                <p className="font-mono text-[11px] font-semibold tracking-wider text-sky-300 uppercase">
+                  Daejeon Innopolis · ICT R&amp;D
+                </p>
+                <p className="mt-0.5 text-sm font-bold sm:text-base">
+                  2018년 대전 대덕특구 기반 출범 · 기업부설 생활안전연구소 운영
+                </p>
+              </div>
+              <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-medium backdrop-blur-sm">
+                대표 이미지 예시
+              </span>
+            </figcaption>
+          </figure>
+
+          <div className="mt-8 grid gap-6 lg:grid-cols-12">
             {/* Company profile table */}
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-6 dark:border-slate-800 dark:bg-slate-900/70">
               <h3 className="flex items-center gap-2 text-lg font-bold text-slate-950 dark:text-white">
@@ -549,6 +597,57 @@ export function Index2View() {
             * GIST LPWA 과제는 2023.10 브로슈어(80km · 5,200만 원)와 기존 홈페이지(100km · 4,730만 원) 간 표기 차이가 있어 추후 최종 계약 기준 확인이 필요합니다.
           </p>
 
+          {/* R&D Lab & Wireless Testbed Visual Showcase */}
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <figure className="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-sm dark:border-slate-800">
+              <div className="relative aspect-[16/9] w-full">
+                <Image
+                  src={sensorRdLabImg}
+                  alt="복합 화재·가스 감지 센서 모듈과 PCB 회로를 연구하는 R&D 실험실 예시"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 620px"
+                  className="object-cover object-center transition duration-500 hover:scale-[1.03]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent"
+                />
+              </div>
+              <figcaption className="absolute right-0 bottom-0 left-0 p-4 text-white sm:p-5">
+                <p className="font-mono text-[10px] font-semibold tracking-wider text-rose-300 uppercase">
+                  Sensor &amp; Fire Safety R&amp;D
+                </p>
+                <p className="mt-0.5 text-sm font-bold">
+                  복합 센서 디바이스 · 화재안전 연구개발 (실 화재 실험실 보유)
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure className="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-sm dark:border-slate-800">
+              <div className="relative aspect-[16/9] w-full">
+                <Image
+                  src={lpwaTowerImg}
+                  alt="산 정상에서 넓은 계곡과 도시를 내려다보는 장거리 무선통신 LPWA 중계탑 예시"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 620px"
+                  className="object-cover object-center transition duration-500 hover:scale-[1.03]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent"
+                />
+              </div>
+              <figcaption className="absolute right-0 bottom-0 left-0 p-4 text-white sm:p-5">
+                <p className="font-mono text-[10px] font-semibold tracking-wider text-sky-300 uppercase">
+                  Long-Range Wireless LPWA
+                </p>
+                <p className="mt-0.5 text-sm font-bold">
+                  면허대역 고출력 LPWA 장거리 무선통신 시험망 (80–100km)
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+
           {/* IP Grid */}
           <div className="mt-12 grid gap-6 lg:grid-cols-12">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-7 dark:border-slate-800 dark:bg-slate-900/70">
@@ -709,6 +808,57 @@ export function Index2View() {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Domain Application Visuals */}
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <figure className="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-sm dark:border-slate-800">
+              <div className="relative aspect-[16/9] w-full">
+                <Image
+                  src={smartFactoryImg}
+                  alt="무선 IoT 안전 센서가 설치된 현대적 스마트 팩토리 내부 예시"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 620px"
+                  className="object-cover object-center transition duration-500 hover:scale-[1.03]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent"
+                />
+              </div>
+              <figcaption className="absolute right-0 bottom-0 left-0 p-4 text-white sm:p-5">
+                <p className="font-mono text-[10px] font-semibold tracking-wider text-sky-300 uppercase">
+                  Smart Factory &amp; Industrial Safety
+                </p>
+                <p className="mt-0.5 text-sm font-bold">
+                  스마트 팩토리 · 산업현장 재난 위험 징후 안전 모니터링
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure className="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-sm dark:border-slate-800">
+              <div className="relative aspect-[16/9] w-full">
+                <Image
+                  src={smartEnergyWaterImg}
+                  alt="태양광 발전 단지와 수자원 정수처리 시설 및 스마트 전력망 전경 예시"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 620px"
+                  className="object-cover object-center transition duration-500 hover:scale-[1.03]"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent"
+                />
+              </div>
+              <figcaption className="absolute right-0 bottom-0 left-0 p-4 text-white sm:p-5">
+                <p className="font-mono text-[10px] font-semibold tracking-wider text-lime-300 uppercase">
+                  Smart Energy Grid &amp; Water
+                </p>
+                <p className="mt-0.5 text-sm font-bold">
+                  스마트 에너지 그리드 · ESS 및 수자원 고도정수처리 연계
+                </p>
+              </figcaption>
+            </figure>
           </div>
 
           {/* 3-Tier Architecture + Sample Dashboard */}
